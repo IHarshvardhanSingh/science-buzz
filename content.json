@@ -5,6 +5,18 @@
   },
   "facts": [
     {
+      "id": "2026-12-11",
+      "date": "2026-12-11",
+      "category": "Biology",
+      "title": "PJ.2.1 The Coronavirus Variant with 24 Spike Protein Change",
+      "headline": "Scientists are monitoring a highly mutated COVID-19 variant known as PJ.2.1.",
+      "description": "The SARS-CoV-2 variant PJ.2.1 has accumulated 24 amino acid differences in its spike protein compared with its closest genetic ancestor. Scientists describe its emergence as a saltation event, meaning multiple genetic changes appeared over a relatively short evolutionary period. The World Health Organization designated PJ.2.1 as a Variant Under Monitoring on November 19, 2026, and assessed its additional global public-health risk as low, with low confidence. There is currently insufficient clinical evidence to determine whether it causes more severe illness.",
+      "source": "World Health Organization",
+      "image": "images/2026-12-11-coronavirus.jpg",
+      "seoTitle": "PJ.2.1 COVID-19 Variant Understanding Its 24 Spike Protein Change",
+      "seoDescription": "Discover why scientists are monitoring SARS-CoV-2 variant PJ.2.1, which has 24 amino acid differences in its spike protein"
+    },
+    {
       "id": "2026-11-21",
       "date": "2026-11-21",
       "category": "Marine Biology",
