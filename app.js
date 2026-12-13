@@ -1,5 +1,7 @@
 /* Science Buzz homepage renderer — keeps the complete published archive visible. */
-const SCIENCE_BUZZ_WORKER = "https://science-buzz-api.harshvardhansinghsolanki.workers.dev";
+// Public email subscriptions are handled by a separate Worker. Content Studio
+// continues to use its independently configured science-buzz-api Worker.
+const SCIENCE_BUZZ_SUBSCRIPTIONS_WORKER = "https://science-buzz-subscriptions.harshvardhansinghsolanki.workers.dev";
 
 const $ = (selector) => document.querySelector(selector);
 const escapeHTML = (value) => String(value ?? "").replace(/[&<>"']/g, (char) => ({
@@ -148,9 +150,13 @@ function setupSubscription() {
     button.disabled = true;
     const values = new FormData(form);
     try {
-      const response = await fetch(`${SCIENCE_BUZZ_WORKER}/api/subscribe`, {
+      const response = await fetch(`${SCIENCE_BUZZ_SUBSCRIPTIONS_WORKER}/api/subscribe`, {
         method: "POST", headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name: values.get("name"), email: values.get("email") })
+        body: JSON.stringify({
+          name: values.get("name"),
+          email: values.get("email"),
+          website: values.get("website") || ""
+        })
       });
       const result = await response.json();
       if (!response.ok) throw new Error(result.error || "Subscription could not be completed.");

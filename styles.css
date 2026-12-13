@@ -52,3 +52,7 @@ footer{margin-top:50px;padding:38px 5vw;border-top:1px solid var(--line);display
 }
 
 @media(max-width:780px){.topbar .site-nav a:not(:last-child){display:inline-flex}}
+
+
+/* Off-screen subscription honeypot: hidden from visitors, available to simple bots. */
+.subscription-website-field{position:absolute!important;left:-10000px!important;top:auto!important;width:1px!important;height:1px!important;overflow:hidden!important}

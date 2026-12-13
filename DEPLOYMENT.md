@@ -116,7 +116,7 @@ This version includes:
 ### Deploy the website files
 1. Extract the ZIP.
 2. Upload/commit the updated website and admin files from the `ScienceBuzz` folder to the root of the existing `science-buzz` GitHub repository (not the outer folder itself).
-3. **Do not blindly overwrite the live `content.json` or delete/replace the existing `images/` folder.** This ZIP's supplied `content.json` contains only three older sample facts and its images folder contains the two logos. Preserve the newer `content.json` and fact images already in your live repository.
+3. This GitHub snapshot contains 14 fact records, 14 static fact article pages and their referenced local images. When deploying this snapshot, review whether the live repository has newer content before replacing `content.json`, `facts/` or `images/`.
 4. Keep the existing GitHub Pages source and Cloudflare Worker secrets/bindings unchanged.
 5. Allow GitHub Pages to finish deploying.
 6. Test these URLs:
@@ -145,5 +145,15 @@ This uses the existing Cloudflare Worker configuration. It does not require new 
 
 ### Notes
 - GitHub Pages serves this site under `/science-buzz/`; do not change the base path to `/`.
-- Existing historical image paths in content.json may refer to files that are not included in this ZIP. Add those image files or update their paths before expecting images to display.
+- The 14 fact image paths and 14 article paths referenced by this GitHub snapshot were checked and resolve to files in the project. Ensure future published facts include their generated image and article files.
 - Search indexing and ranking are controlled by Google and are not guaranteed by submitting a sitemap.
+
+## Public email subscriptions (separate Worker)
+
+The homepage subscription form posts to the dedicated public subscription Worker:
+
+`https://science-buzz-subscriptions.harshvardhansinghsolanki.workers.dev/api/subscribe`
+
+This Worker is separate from `science-buzz-api`, which remains responsible for GitHub authentication, Content Studio and fact publishing. The homepage sends the subscriber name, email address and an off-screen `website` honeypot field. The subscription Worker validates the request origin against `https://iharshvardhansingh.github.io`.
+
+Do not change the Content Studio Worker URL or redeploy the publisher Worker as part of a homepage subscription update. Deploy the website files to the repository root and let GitHub Pages publish them. Then hard-refresh the homepage and test a fresh subscription, confirmation email and unsubscribe link.
