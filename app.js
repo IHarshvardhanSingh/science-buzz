@@ -25,10 +25,8 @@ function resolveFactImage(image) {
   return new URL(path, document.baseURI).href;
 }
 
-function factSlug(fact) {
-  const title = String(fact.title || "science-fact").toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 70).replace(/-$/g, "");
-  return `${title || "science-fact"}-${fact.date || "undated"}`;
+function factArticleUrl(fact) {
+  return fact.article || `facts/${String(fact.title || "science-fact").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}-${fact.date || "undated"}/`;
 }
 
 async function loadPublishedFacts() {
@@ -86,7 +84,7 @@ function renderArchive(facts) {
     }
     grid.innerHTML = visibleFacts.map((fact) => {
       const image = resolveFactImage(fact.image);
-      const url = `facts/${factSlug(fact)}/`;
+      const url = factArticleUrl(fact);
       return `<article class="item">
         <a class="fact-card-link" href="${url}" aria-label="Read ${escapeHTML(fact.title)}">
           ${image ? `<img src="${escapeHTML(image)}" alt="${escapeHTML(fact.title)}" loading="lazy" onerror="this.hidden=true">` : '<div class="fact-card-placeholder">⚛</div>'}
@@ -122,6 +120,8 @@ function renderToday(facts) {
   setText("#today-headline", fact.headline || fact.title);
   setText("#today-description", fact.description || "");
   setText("#today-source", fact.source || "Science Buzz");
+  const readLink = $("#today-read");
+  if (readLink) readLink.href = factArticleUrl(fact);
   showImage($("#today-image"), $("#image-fallback"), fact.image, fact.title);
 
   const shareButton = $("#share-btn");
