@@ -2,40 +2,28 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
-<link rel="icon" type="image/png" sizes="48x48" href="favicon-48x48.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="description" content="Explore fascinating science facts, discoveries, space, biology, technology and the natural world. One amazing science fact every day from Science Buzz.">
-<meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="author" content="Science Buzz — Digital Guide">
+<meta name="description" content="Science Buzz — one amazing science fact every day.">
 <meta name="theme-color" content="#06101d">
-<link rel="canonical" href="https://iharshvardhansingh.github.io/science-buzz/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Science Buzz">
-<meta property="og:title" content="Science Buzz — Amazing Science Facts">
-<meta property="og:description" content="Explore fascinating science facts, discoveries, space, biology, technology and the natural world.">
-<meta property="og:url" content="https://iharshvardhansingh.github.io/science-buzz/">
-<meta property="og:image" content="https://iharshvardhansingh.github.io/science-buzz/images/science-buzz-logo.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Science Buzz — Amazing Science Facts">
-<meta name="twitter:description" content="One amazing science fact every day. Explore science discoveries and explanations.">
-<meta name="twitter:image" content="https://iharshvardhansingh.github.io/science-buzz/images/science-buzz-logo.png">
 <title>Science Buzz — Amazing Science Facts</title>
 <link rel="stylesheet" href="styles.css">
-<script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "WebSite", "name": "Science Buzz", "url": "https://iharshvardhansingh.github.io/science-buzz/", "description": "One amazing science fact every day.", "publisher": {"@type": "Organization", "name": "Digital Guide", "url": "https://www.digitalguide.co.in/"}}\n</script>
 </head>
 <body>
 <header class="topbar">
 <a class="logo" href="./"><span>⚛</span> Science <b>Buzz</b></a>
-<nav><a href="#today">Today</a><a href="#explore">Explore</a><a href="admin/">Content Studio</a></nav>
+<nav class="site-nav" aria-label="Main navigation">
+<a href="./" aria-current="page">Home</a>
+<a href="why-science/">Why Science?</a>
+<a href="science-careers/">Science Careers</a>
+<a href="#subscribe">Subscribe</a>
+<a href="about/">About Science Buzz</a>
+<a class="nav-admin" href="admin/">Content Studio</a>
+</nav>
 </header>
 <main>
 <section class="hero">
 <div><p class="eyebrow">SCIENCE • CURIOSITY • DISCOVERY</p>
-<h1>Be curious.<br><em>Every single day.</em></h1>
-<p>Science Buzz turns fascinating science into quick, visual discoveries you can learn, remember and share.</p>
+<h1>One amazing<br><em>science fact</em><br>every day.</h1>
+<p>Explore fascinating discoveries, understand the science shaping our world, and find inspiration for your future in science.</p>
 <a class="cta" href="#today">Discover today's fact ↓</a></div>
 <div class="hero-visual"><div class="ring r1"></div><div class="ring r2"></div><div class="globe">✦</div><div class="spark s1">+</div><div class="spark s2">✦</div></div>
 </section>
@@ -43,12 +31,25 @@
 <div class="section-top"><div><p class="eyebrow">FACT OF THE DAY</p><h2 id="today-title">Loading…</h2></div><span id="today-date" class="pill"></span></div>
 <article class="today-card">
 <div class="visual"><img id="today-image" alt=""><div id="image-fallback" class="fallback">⚛</div></div>
-<div class="today-copy"><span id="today-category" class="tag"></span><h3 id="today-headline"></h3><p id="today-description"></p><div class="source"><b>🔬 Source</b><span id="today-source"></span></div><a id="today-read" class="share" href="#explore">Read full fact ↗</a> <button id="share-btn" class="share">Share this fact ↗</button></div>
+<div class="today-copy"><span id="today-category" class="tag"></span><h3 id="today-headline"></h3><p id="today-description"></p><div class="source"><b>🔬 Source</b><span id="today-source"></span></div><button id="share-btn" class="share">Share this fact ↗</button></div>
 </article>
 </section>
 <section id="explore" class="section">
 <div class="section-top"><div><p class="eyebrow">EXPLORE</p><h2>More science to discover</h2></div><select id="filter"><option value="all">All topics</option></select></div>
 <div id="grid" class="grid"></div>
+</section>
+<section id="subscribe" class="section subscribe-section">
+<div class="subscribe-card">
+<div><p class="eyebrow">STAY CURIOUS</p><h2>Get the next science fact in your inbox.</h2><p>Subscribe to receive an email whenever a new Science Buzz fact is published. Confirm your email to activate your subscription. You can manage it anytime using the preferences and unsubscribe link included in our emails.</p></div>
+<form id="subscribe-form" class="subscribe-form">
+<label for="subscriber-name">Your name <span>(optional)</span></label>
+<input id="subscriber-name" name="name" type="text" maxlength="100" autocomplete="name" placeholder="Your name">
+<label for="subscriber-email">Email address</label>
+<input id="subscriber-email" name="email" type="email" maxlength="254" autocomplete="email" placeholder="you@example.com" required>
+<button type="submit" class="subscribe-button">Subscribe to Science Buzz</button>
+<p id="subscribe-status" class="subscribe-status" role="status" aria-live="polite"></p>
+</form>
+</div>
 </section>
 </main>
 <footer>
