@@ -14,7 +14,8 @@
       "source": "Press Information Bureau",
       "image": "images/2026-12-12-untitled.png",
       "seoTitle": "Dr. Jagannath Nayak: Indian Scientist Behind Fibre-Optic",
-      "seoDescription": "Discover how Dr. Jagannath Nayak contributed to India's indigenous fibre-optic gyroscope technology, used in missiles, aircraft and main battle tanks."
+      "seoDescription": "Discover how Dr. Jagannath Nayak contributed to India's indigenous fibre-optic gyroscope technology, used in missiles, aircraft and main battle tanks.",
+      "article": "facts/the-indian-technology-helping-missiles-navigate-with-precision-2026-12-12/"
     },
     {
       "id": "2026-12-11",
@@ -26,7 +27,8 @@
       "source": "GSA Today",
       "image": "images/2026-12-11-zelandia.jfif",
       "seoTitle": "Zealandia: The Hidden Eighth Continent Beneath the Pacific Ocean",
-      "seoDescription": "Discover Zealandia, a 4.9-million-square-kilometre region of continental crust in the southwest Pacific, approximately 94–95% of which lies underwater."
+      "seoDescription": "Discover Zealandia, a 4.9-million-square-kilometre region of continental crust in the southwest Pacific, approximately 94–95% of which lies underwater.",
+      "article": "facts/zealandia-earth-s-almost-completely-hidden-continent-2026-12-11/"
     },
     {
       "id": "2026-11-21",
@@ -36,7 +38,8 @@
       "headline": "Scientists discovered an enormous icefish breeding colony covering approximately 240 square kilometres beneath the Weddell Sea.",
       "description": "In February 2021, researchers aboard the German research vessel Polarstern discovered an extraordinary underwater breeding ground beneath the Antarctic ice in the Weddell Sea.\nThe colony belongs to a species called Jonah's icefish (Neopagetopsis ionah). Scientists estimated that the area contained approximately 60 million active fish nests, spread across at least 240 square kilometers of the seafloor.\nEach circular nest is roughly 60 centimeters wide and is typically guarded by an adult fish protecting its eggs. Researchers estimated that many nests contained around 1,700 eggs.\nThe discovery was made using an underwater camera system towed across the ocean floor, at depths of approximately 420–535 metres.\nThis remarkable ecosystem is considered the largest continuous fish breeding colony discovered to date.",
       "source": "Alfred Wegener Institute (AWI)",
-      "image": "images/2026-11-21-antarctic-icefish-nest-city.png"
+      "image": "images/2026-11-21-antarctic-icefish-nest-city.png",
+      "article": "facts/an-underwater-city-of-60-million-fish-nests-beneath-antarctic-ice-2026-11-21/"
     },
     {
       "id": "2026-11-03",
@@ -46,7 +49,8 @@
       "headline": "Canadian engineers are exploring a way to compress plasma without a conventional solid reactor inner wall.",
       "description": "Canadian fusion company General Fusion is developing a technology called Magnetized Target Fusion. In its concept, a spinning layer of liquid metal surrounds magnetised plasma. A large array of synchronized pistons is designed to push the liquid metal inward, compressing the plasma and helping it reach conditions needed for fusion. The liquid metal could also absorb energy from fusion reactions and help protect the reactor structure.",
       "source": "General Fusion",
-      "image": "images/2026-11-03-canada-s-liquid-metal-fusion-reactor.png"
+      "image": "images/2026-11-03-canada-s-liquid-metal-fusion-reactor.png",
+      "article": "facts/a-fusion-reactor-concept-uses-liquid-metal-and-powerful-pistons-2026-11-03/"
     },
     {
       "id": "2026-11-02",
@@ -56,7 +60,8 @@
       "headline": "A new navigation satellite is an important step toward improving India’s homegrown navigation system.",
       "description": "ISRO successfully launched the NVS-03 navigation satellite aboard the GSLV-F18 rocket from Sriharikota on 30 October 2026. NVS-03 is part of India’s NavIC system, which provides positioning, navigation, and timing services across India and nearby regions. The satellite is designed to help improve the availability and continuity of NavIC. However, one successful launch does not by itself guarantee that the entire constellation is fully operational: the satellite must complete post-launch operations and be validated for service, and further satellites are needed to strengthen the system",
       "source": "ISRO",
-      "image": "images/2026-11-02-isro-launches-nvs-03-for-navic.png"
+      "image": "images/2026-11-02-isro-launches-nvs-03-for-navic.png",
+      "article": "facts/isro-launches-nvs-03-to-strengthen-india-s-navic-2026-11-02/"
     },
     {
       "id": "2026-11-01",
@@ -66,7 +71,8 @@
       "headline": "Researchers have developed flexible adhesives that can stick to wet, moving tissue",
       "description": "Surgical adhesives must work in challenging conditions: living tissue is wet, flexible, and constantly moving. Researchers have developed bio-inspired adhesives designed to stick to wet tissues and remain flexible as they move. In a published study, a tough adhesive inspired by slug mucus sealed a defect in a pig’s heart—even while the heart was beating. The work could help inspire future surgical sealants, but it should not be described as a routine, approved treatment for human heart surgery.",
       "source": "Science Research",
-      "image": "images/2026-11-01-bio-inspired-glue-for-beating-hearts.png"
+      "image": "images/2026-11-01-bio-inspired-glue-for-beating-hearts.png",
+      "article": "facts/mussel-inspired-surgical-glue-2026-11-01/"
     },
     {
       "id": "2026-10-19",
@@ -76,7 +82,8 @@
       "headline": "A key safety system for India's human spaceflight mission passes ground tests.",
       "description": "On 16 October 2026, the Indian Space Research Organisation (ISRO) announced the successful completion of a series of Crew Module–Service Module separation tests for its Gaganyaan programme. The tests simulated the separation process, including the disconnection of electrical and fluid connections between the two modules. Before the spacecraft's crew module re-enters Earth's atmosphere, it must separate from the service module. The tests also assessed the shock-survivability of critical crew-module systems. This milestone supports preparations for Gaganyaan's first uncrewed mission, targeted for 2026; it does not mean that a crewed mission has already flown.",
       "source": "ISRO",
-      "image": "images/2026-10-19-gaganyaan-separation-system-explained.png"
+      "image": "images/2026-10-19-gaganyaan-separation-system-explained.png",
+      "article": "facts/isro-tests-a-critical-gaganyaan-spacecraft-separation-system-2026-10-19/"
     },
     {
       "id": "2026-10-03",
@@ -86,7 +93,8 @@
       "headline": "Natural Gas has been discovered in the deepwater Mahanadi Basin",
       "description": "ONGC Discovered Natural Gas in a deepwater exploration about 43 KM off Odisha Konark Coast",
       "source": "ONGC",
-      "image": "images/2026-10-03-chatgpt-image-sep-28-2026-09_34_31-pm.png"
+      "image": "images/2026-10-03-chatgpt-image-sep-28-2026-09_34_31-pm.png",
+      "article": "facts/ongc-finds-natural-gas-off-odisha-coast-2026-10-03/"
     },
     {
       "id": "2026-10-01",
@@ -96,7 +104,8 @@
       "headline": "Reseachers are testing the boat shaped Durupinar in Turkiye",
       "description": "Investigation Ongoing",
       "source": "Noah's Ark Scan",
-      "image": "images/2026-10-01-chatgpt-image-sep-28-2026-09_41_19-pm.png"
+      "image": "images/2026-10-01-chatgpt-image-sep-28-2026-09_41_19-pm.png",
+      "article": "facts/a-4300-year-old-mystery-under-investigation-2026-10-01/"
     },
     {
       "id": "2026-09-23",
@@ -106,7 +115,8 @@
       "headline": "A huge lunar crater was created by an asteroid-sized impact.",
       "description": "NASA's Lunar Reconnaissance Orbiter detected a new crater named McGetchin on the Moon. A comet or asteroid estimated to be about 10–20 metres (30–60 feet) across struck the lunar surface sometime between April and May 2024. The resulting crater is roughly two soccer fields across, and craters of this size are expected only about once every 132 years.\nSource: NASA / NASA GSFC / Intuitive Machines",
       "source": "NASA",
-      "image": "images/2026-09-23-chatgpt-image-sep-23-2026-10_06_51-pm.png"
+      "image": "images/2026-09-23-chatgpt-image-sep-23-2026-10_06_51-pm.png",
+      "article": "facts/a-new-crater-has-appeared-on-the-moon-2026-09-23/"
     },
     {
       "id": "2026-09-21",
@@ -116,7 +126,8 @@
       "headline": "A Gell that turns Brain Cell into Neurons",
       "description": "For years, one of the most frustrating facts in neuroscience has been this. Once your brain loses neurons, it basically doesn't get them back. The adult brain can make a few new ones here and there, but nowhere near enough to fix the kind of damage that diseases like Alzheimer's cause. So researchers have spent a long time trying to find a workaround, some way to convince the brain to grow replacement neurons on demand",
       "source": "Research Paper",
-      "image": "images/2026-09-21-aa2bb1vy.png"
+      "image": "images/2026-09-21-aa2bb1vy.png",
+      "article": "facts/gel-conversion-2026-09-21/"
     },
     {
       "id": "2026-09-13",
@@ -126,7 +137,8 @@
       "headline": "Venus spins incredibly slowly.",
       "description": "Venus takes about 243 Earth days to rotate once on its axis, while it takes about 225 Earth days to orbit the Sun.",
       "source": "NASA",
-      "image": "images/venus.jpg"
+      "image": "images/venus.jpg",
+      "article": "facts/a-day-on-venus-is-longer-than-its-year-2026-09-13/"
     },
     {
       "id": "2026-09-12",
@@ -136,7 +148,8 @@
       "headline": "Some plants communicate through chemical signals.",
       "description": "When attacked, plants can release airborne chemicals that influence nearby plants and can help them prepare defensive responses.",
       "source": "Plant ecology research",
-      "image": "images/tree.jpg"
+      "image": "images/tree.jpg",
+      "article": "facts/plants-can-warn-their-neighbors-2026-09-12/"
     },
     {
       "id": "2026-09-11",
@@ -146,7 +159,8 @@
       "headline": "Light has a remarkable dual nature.",
       "description": "Experiments show that light displays both wave-like and particle-like behavior, a key idea in quantum physics.",
       "source": "Quantum physics",
-      "image": "images/light.jpg"
+      "image": "images/light.jpg",
+      "article": "facts/light-can-behave-like-a-wave-and-a-particle-2026-09-11/"
     }
   ]
 }
