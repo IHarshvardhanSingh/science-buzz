@@ -104,7 +104,7 @@ function renderArchive(facts) {
   draw();
 
   const heading = $("#explore h2");
-  if (heading) heading.textContent = `Explore the Wonders of Science (${facts.length} facts)`;
+  if (heading) heading.textContent = "Explore the Wonders of Science";
 }
 
 function renderToday(facts) {
