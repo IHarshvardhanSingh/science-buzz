@@ -1,22 +1,201 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>About Science Buzz | Science Buzz</title><meta name="description" content="Learn about the Science Buzz mission and its ownership by Digital Guide.">
-<meta name="theme-color" content="#06101d"><meta name="robots" content="index,follow">
-<link rel="canonical" href="https://iharshvardhansingh.github.io/science-buzz/about/">
-<link rel="stylesheet" href="../styles.css"></head><body><header class="topbar">
-<a class="logo" href="../"><span>⚛</span> Science <b>Buzz</b></a>
-<nav class="site-nav" aria-label="Main navigation">
-<a href="../">Home</a><a href="../why-science/">Why Science?</a><a href="../science-careers/">Science Careers</a><a href="../#subscribe">Subscribe</a><a href="../about/">About Science Buzz</a>
-</nav></header><main><section class="page-hero">
-<p class="eyebrow">ABOUT SCIENCE BUZZ</p>
-<h1>Curiosity is where<br><em>discovery begins.</em></h1>
-<p class="lead">Science Buzz is an educational initiative built around a simple idea: make science interesting, accessible and part of everyday learning.</p>
-</section>
-<section class="page-section"><h2>Our mission</h2><p>Our mission is to encourage scientific curiosity by sharing fascinating facts, explaining discoveries and helping learners explore the opportunities that science can open after school.</p></section>
-<section class="page-section"><h2>A product of Digital Guide</h2><div class="content-card"><p>Science Buzz is owned and developed by <strong>Digital Guide</strong>, an independent software and digital learning initiative.</p><p>We believe useful technology and accessible educational content can help learners discover, understand and grow.</p><a class="page-cta" href="https://www.digitalguide.co.in" target="_blank" rel="noopener noreferrer">Visit Digital Guide ↗</a></div></section>
-<section class="page-section"><h2>Contact</h2><p>For feedback, collaboration or questions about Science Buzz, visit the Digital Guide website and use its published contact information.</p><div class="page-footer-links"><a href="https://www.digitalguide.co.in">digitalguide.co.in</a><a href="../#subscribe">Subscribe to Science Buzz</a></div></section></main><footer>
-<div class="footer-brand"><div class="logo"><span>⚛</span> Science <b>Buzz</b></div><p>One amazing science fact every day.</p></div>
-<div class="footer-owner"><img src="../images/digital-guide-logo.png" alt="Digital Guide" class="owner-logo"><div class="copyright">
-<span>© <span class="year"></span> <strong>Digital Guide</strong>. All Rights Reserved.</span><span>Science Buzz is a product of Digital Guide.</span>
-<a href="https://www.digitalguide.co.in" target="_blank" rel="noopener noreferrer">www.digitalguide.co.in ↗</a></div></div></footer>
-<script>document.querySelectorAll(".year").forEach(x=>x.textContent=new Date().getFullYear());</script></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Science Buzz | Our Story, Mission & Founder</title>
+  <meta name="description" content="Discover the Science Buzz mission: inspiring students to take an interest in science through accessible stories about discoveries and developments from around the world.">
+  <meta name="theme-color" content="#06101d">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://sciencebuzz.in/about/">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="stylesheet" href="../styles.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="About Science Buzz | Our Story, Mission & Founder">
+  <meta property="og:description" content="A student-focused science learning initiative by Digital Guide, created to make science interesting, accessible and connected to the world.">
+  <meta property="og:url" content="https://sciencebuzz.in/about/">
+  <meta property="og:image" content="https://sciencebuzz.in/images/science-buzz-logo.png">
+  <style>
+    .about-main{max-width:1160px;margin:0 auto;padding:0 26px 30px}
+    .about-hero{padding:70px 0 46px}
+    .about-kicker{margin:0 0 12px;color:var(--green);font-size:11px;font-weight:850;letter-spacing:2.5px;text-transform:uppercase}
+    .about-title{max-width:900px;margin:0 0 34px;font-size:clamp(38px,5.3vw,64px);line-height:1.04;letter-spacing:-2.5px}
+    .about-title em{color:var(--green);font-style:normal}
+    .about-overview{display:grid;grid-template-columns:minmax(230px,.72fr) minmax(0,1.5fr);gap:34px;align-items:center;padding:30px;border:1px solid var(--line);border-radius:25px;background:linear-gradient(130deg,#102a40e8,#0a1828f2);box-shadow:0 24px 70px #0004}
+    .about-brand-panel{min-height:280px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:17px;padding:24px;border:1px solid #55e1b52c;border-radius:20px;background:radial-gradient(circle at 50% 35%,#17445a,#0a1a2b 70%);text-align:center}
+    .about-brand-panel img{display:block;width:min(190px,75%);height:auto;aspect-ratio:1;object-fit:contain;filter:drop-shadow(0 12px 22px #0007)}
+    .about-brand-panel p{max-width:240px;margin:0;color:#d7e8f5;font-size:14px;line-height:1.55}
+    .about-overview-copy h2,.about-section-heading{margin:0 0 15px;font-size:clamp(26px,3vw,36px);line-height:1.15;letter-spacing:-1px}
+    .about-overview-copy p{margin:0 0 14px;color:var(--muted);font-size:16px;line-height:1.8}
+    .about-overview-copy p:last-child{margin-bottom:0}
+    .about-section{padding:48px 0}
+    .about-section-intro{max-width:790px;margin:0 0 25px;color:var(--muted);font-size:16px;line-height:1.8}
+    .about-mission-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .about-mission-card{padding:23px;border:1px solid var(--line);border-radius:17px;background:linear-gradient(135deg,#10243a,#0a1726)}
+    .about-mission-card .about-number{display:inline-grid;place-items:center;width:34px;height:34px;margin-bottom:13px;border:1px solid #55e1b54a;border-radius:11px;background:#55e1b512;color:var(--green);font-size:13px;font-weight:850}
+    .about-mission-card h3{margin:0 0 7px;font-size:18px}
+    .about-mission-card p{margin:0;color:var(--muted);font-size:14px;line-height:1.7}
+    .about-mission-note{margin-top:20px;padding:19px 21px;border-left:3px solid var(--green);border-radius:0 13px 13px 0;background:#55e1b50d;color:#dce9f4;line-height:1.75}
+    .about-founder{display:grid;grid-template-columns:minmax(250px,.72fr) minmax(0,1.45fr);gap:38px;align-items:center;padding:30px;border:1px solid var(--line);border-radius:25px;background:linear-gradient(135deg,#10283d,#091625);box-shadow:0 25px 65px #0004}
+    .about-founder-photo{width:100%;max-width:330px;justify-self:center;aspect-ratio:4/5;overflow:hidden;border:1px solid #6ba9ff55;border-radius:46% 46% 24px 24px;background:#082b55;box-shadow:0 18px 45px #0005}
+    .about-founder-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 45%}
+    .about-founder-copy .about-kicker{margin-bottom:10px}
+    .about-founder-copy h2{margin:0 0 6px;font-size:clamp(28px,3.5vw,40px);line-height:1.12;letter-spacing:-1px}
+    .about-founder-role{margin:0 0 20px;color:var(--green);font-size:13px;font-weight:750;letter-spacing:.4px}
+    .about-founder-copy p{color:var(--muted);font-size:15px;line-height:1.85}
+    .about-signoff{margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
+    .about-signoff strong{display:block;color:var(--text);font-size:19px}
+    .about-signoff span{color:var(--muted);font-size:13px}
+    .about-closing{margin:48px 0 10px;padding:32px;border:1px solid #55e1b544;border-radius:20px;background:linear-gradient(120deg,#103244,#0c1c2d);text-align:center}
+    .about-closing h2{margin:0 0 9px;font-size:clamp(25px,3vw,34px)}
+    .about-closing p{max-width:660px;margin:0 auto 18px;color:var(--muted);line-height:1.7}
+    .about-closing a{display:inline-block;padding:11px 17px;border-radius:10px;background:var(--green);color:#041019;font-weight:850}
+    @media(max-width:780px){
+      .about-main{padding:0 18px 20px}
+      .about-hero{padding:48px 0 25px}
+      .about-title{font-size:clamp(36px,10vw,48px);letter-spacing:-1.8px;margin-bottom:23px}
+      .about-overview{grid-template-columns:1fr;padding:18px;gap:22px}
+      .about-brand-panel{min-height:220px}
+      .about-brand-panel img{width:145px}
+      .about-section{padding:32px 0}
+      .about-mission-grid{grid-template-columns:1fr}
+      .about-founder{grid-template-columns:1fr;padding:20px;gap:25px}
+      .about-founder-photo{max-width:270px}
+      .about-closing{padding:25px 18px}
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "name": "About Science Buzz",
+    "url": "https://sciencebuzz.in/about/",
+    "description": "Learn about the Science Buzz mission, its student-focused approach to science learning and its founder.",
+    "mainEntity": {
+      "@type": "Organization",
+      "name": "Science Buzz",
+      "url": "https://sciencebuzz.in/",
+      "logo": "https://sciencebuzz.in/images/science-buzz-logo.png",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Digital Guide",
+        "url": "https://www.digitalguide.co.in/"
+      },
+      "founder": {
+        "@type": "Person",
+        "name": "Harshvardhan Singh"
+      }
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="../"><span>⚛</span> Science <b>Buzz</b></a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="../">Home</a>
+      <a href="../why-science/">Why Science?</a>
+      <a href="../science-careers/">Science Careers</a>
+      <a href="../#subscribe">Subscribe</a>
+      <a href="../about/" aria-current="page">About Science Buzz</a>
+    </nav>
+  </header>
+
+  <main class="about-main">
+    <section class="about-hero" aria-labelledby="about-page-title">
+      <p class="about-kicker">THE STORY BEHIND SCIENCE BUZZ</p>
+      <h1 class="about-title" id="about-page-title">Making science interesting.<br><em>Inspiring curious minds.</em></h1>
+
+      <div class="about-overview">
+        <div class="about-brand-panel">
+          <img src="../images/science-buzz-logo.png" alt="Science Buzz logo" width="500" height="500">
+          <p>One amazing science fact every day.</p>
+        </div>
+        <div class="about-overview-copy">
+          <h2>Science Buzz at a glance</h2>
+          <p><strong>Science Buzz is a student-focused science learning initiative by Digital Guide.</strong> It has been created with a clear purpose: to increase students' interest in science as a subject and help them see it as something more than a collection of textbook chapters, definitions and examinations.</p>
+          <p>Science is happening all around us. New discoveries are made, technologies are developed, long-standing questions are investigated and fresh ideas change how we understand the world. Science Buzz brings these discoveries and developments from across the world closer to students through engaging, approachable science content.</p>
+          <p>By connecting what students encounter in their studies with what is happening in the wider world of science, Science Buzz aims to make learning feel relevant, exciting and connected to everyday life.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" aria-labelledby="mission-title">
+      <p class="about-kicker">WHY WE EXIST</p>
+      <h2 class="about-section-heading" id="mission-title">Our mission: turn curiosity into a habit.</h2>
+      <p class="about-section-intro">Our mission is to nurture a lasting interest in science among students. We want every learner to feel encouraged to ask questions, explore ideas and discover how scientific knowledge helps explain the world and shape its future.</p>
+
+      <div class="about-mission-grid">
+        <article class="about-mission-card">
+          <span class="about-number">01</span>
+          <h3>Spark students' interest</h3>
+          <p>Present science in an engaging way that invites students to look beyond memorisation and become genuinely interested in the subject.</p>
+        </article>
+        <article class="about-mission-card">
+          <span class="about-number">02</span>
+          <h3>Bring world discoveries closer</h3>
+          <p>Share notable discoveries, research, inventions and scientific developments from around the world so learners can see science in action.</p>
+        </article>
+        <article class="about-mission-card">
+          <span class="about-number">03</span>
+          <h3>Connect lessons with real life</h3>
+          <p>Help students connect the ideas they study in class with real events, questions and advances in science and technology.</p>
+        </article>
+        <article class="about-mission-card">
+          <span class="about-number">04</span>
+          <h3>Encourage questions and exploration</h3>
+          <p>Promote a habit of asking why and how, thinking carefully and continuing to learn beyond the classroom.</p>
+        </article>
+      </div>
+
+      <div class="about-mission-note">We believe that a single interesting fact can lead to a question, a question can lead to exploration, and exploration can grow into a lifelong appreciation of science.</div>
+    </section>
+
+    <section class="about-section" aria-labelledby="founder-title">
+      <div class="about-founder">
+        <div class="about-founder-photo">
+          <img src="../images/founder-harshvardhan-singh.jpg" alt="Harshvardhan Singh, founder of Science Buzz" width="340" height="655" loading="lazy">
+        </div>
+        <div class="about-founder-copy">
+          <p class="about-kicker">A NOTE TO STUDENTS AND READERS</p>
+          <h2 id="founder-title">From the desk of the founder</h2>
+          <p class="about-founder-role">Harshvardhan Singh · Founder, Science Buzz</p>
+          <p>Dear Students and Curious Minds,</p>
+          <p>I have always believed that science should not feel limited to textbooks or examinations. It is a way of understanding the world around us, asking meaningful questions and looking for evidence-based answers. Some of the most exciting lessons in science come from seeing how knowledge is used, challenged and expanded through discoveries happening around the world.</p>
+          <p>I envisioned Science Buzz as a way to bring that excitement closer to students. My hope is that when you read about a new discovery, an invention or an important scientific development, you begin to connect it with what you learn in class—and feel inspired to explore further.</p>
+          <p>Through Science Buzz, I want to encourage you to stay curious, think independently and never hesitate to ask questions. You do not need to know every answer today. Keep observing, keep learning and keep exploring. Every great discovery begins with curiosity.</p>
+          <p>Thank you for being part of the Science Buzz journey.</p>
+          <div class="about-signoff">
+            <strong>Harshvardhan Singh</strong>
+            <span>Founder, Science Buzz · A product of Digital Guide</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-closing" aria-label="Continue exploring Science Buzz">
+      <h2>Stay curious. Keep discovering.</h2>
+      <p>Explore the latest science stories, revisit a fascinating fact or subscribe to receive new discoveries in your inbox.</p>
+      <a href="../#explore">Explore Science Buzz</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand">
+      <div class="logo"><span>⚛</span> Science <b>Buzz</b></div>
+      <p>One amazing science fact every day.</p>
+    </div>
+    <div class="footer-owner">
+      <img src="../images/digital-guide-logo.png" alt="Digital Guide" class="owner-logo">
+      <div class="copyright">
+        <span>© <span class="year"></span> <strong>Digital Guide</strong>. All Rights Reserved.</span>
+        <span>Science Buzz is a product of Digital Guide.</span>
+        <a href="https://www.digitalguide.co.in" target="_blank" rel="noopener noreferrer">www.digitalguide.co.in ↗</a>
+      </div>
+    </div>
+  </footer>
+  <script>document.querySelectorAll(".year").forEach(x => x.textContent = new Date().getFullYear());</script>
+</body>
+</html>
