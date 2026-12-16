@@ -120,3 +120,87 @@
 .frontier-tags{display:flex;flex-wrap:wrap;gap:8px}
 .frontier-tags span{padding:7px 10px;border:1px solid #d9e8f5;border-radius:999px;background:#f0f7fd;color:#315a7b;font-size:10px;font-weight:750}
 @media(max-width:600px){.more-frontiers{grid-template-columns:1fr;padding:16px}}
+
+
+/* Science Buzz shared dark-theme alignment — page-only overrides */
+.why-science-page{
+  --why-ink:#f7fbff;
+  --why-muted:#9fb1c5;
+  --why-blue:#6ba9ff;
+  --why-sky:#10243a;
+  --why-gold:#55e1b5;
+  --why-border:#ffffff18;
+  --why-white:#0d1b2d;
+  background:radial-gradient(circle at 75% 0,#123653 0,#071321 32%,#040a12 100%);
+  color:var(--why-ink);
+}
+.why-topbar{background:#050c14e8;border-bottom:1px solid #ffffff18;box-shadow:0 5px 22px #0004;backdrop-filter:blur(18px)}
+.why-brand{color:#f7fbff}
+.why-brand img{background:transparent}
+.why-brand small{color:#9fb1c5}
+.why-nav{color:#9fb1c5}
+.why-nav a:hover,.why-nav a.is-active{color:#55e1b5}
+.why-nav a.is-active:after{background:#55e1b5}
+.why-nav .why-subscribe{background:#55e1b5;color:#041019;box-shadow:0 6px 15px #55e1b533}
+.why-nav .why-subscribe:hover{background:#70ebc5;color:#041019}
+.why-kicker{color:#55e1b5}
+.why-kicker-blue{color:#6ba9ff}
+.why-hero{background:radial-gradient(circle at 85% 15%,#16425f 0,#10243a 43%,#081624 82%);box-shadow:0 20px 55px #0006}
+.why-hero h1 em,.why-final-cta h2 em{color:#55e1b5}
+.why-hero-lead,.why-hero-points span{color:#c3d2e1}
+.why-hero-points b{color:#55e1b5}
+.why-button-primary{background:#55e1b5;color:#041019!important;box-shadow:0 8px 20px #55e1b52b}
+.why-button-primary:hover{background:#70ebc5}
+.why-section-heading h2,.challenge-intro h2{color:#f7fbff}
+.why-section-heading p:not(.why-kicker),.challenge-intro>p:last-child{color:#9fb1c5}
+.why-section-count{border-color:#ffffff22;background:#0d1b2d;color:#b7c9dc}
+.daily-card{border-color:#ffffff18;background:#0d1b2d;box-shadow:0 7px 22px #0004}
+.daily-card:hover,.discovery-card:hover{box-shadow:0 14px 28px #0007}
+.daily-card>img{background:#091522}
+.daily-number,.science-principle b{color:#55e1b5}
+.daily-card h3,.discovery-copy h3{color:#f7fbff}
+.daily-card p,.science-principle,.discovery-copy p{color:#a9bbce}
+.science-principle{border-top-color:#ffffff18}
+.why-observation-note{border-color:#55e1b533;background:#55e1b50d}
+.note-icon{background:#55e1b5;color:#041019}
+.why-observation-note p{color:#b8c9d9}
+.why-observation-note strong{color:#f7fbff}
+.why-discoveries{background:linear-gradient(180deg,#0b1929,#0d1b2d 55%,#081624)}
+.discovery-card{border-color:#ffffff18;background:#0d1b2d;box-shadow:0 7px 22px #0004}
+.discovery-card>img{background:#091522}
+.discovery-meta{color:#9fb1c5}
+.discovery-status{background:#55e1b51a;color:#75edc8}
+.discovery-status-research{background:#f0bd4a20;color:#ffd77c}
+.discovery-copy>a,.why-sources a,.why-footer-links a,.why-footer-bottom a{color:#6ba9ff}
+.visual-disclaimer{color:#8298ad}
+.outlook-panel{border-color:#ffffff18;background:#0d1b2d;box-shadow:0 16px 42px #0005}
+.outlook-image{background:#091522}
+.outlook-content h2{color:#f7fbff}
+.outlook-content h2 em{color:#55e1b5}
+.outlook-content h2 span{color:#9fc7ef}
+.outlook-content>p:not(.why-kicker){color:#aebfd0}
+.scientific-steps article{border-color:#ffffff18;background:#10243a}
+.scientific-steps article>b{background:#55e1b51a;color:#55e1b5}
+.scientific-steps h3{color:#f0f6fc}
+.scientific-steps p{color:#9fb1c5}
+.challenge-card{border-color:#ffffff18;background:#0d1b2d;box-shadow:0 8px 22px #0004}
+.challenge-card>span{color:#55e1b5}
+.challenge-card h3{color:#f0f6fc}
+.challenge-card p{color:#9fb1c5}
+.problem-solving-callout{border-left-color:#55e1b5;background:#55e1b50d;color:#b7c9dc}
+.problem-solving-callout strong{color:#75edc8}
+.why-final-cta{background:linear-gradient(120deg,#102b3b,#0b1929 62%,#071321);box-shadow:0 18px 42px #0006}
+.why-final-cta p:not(.why-kicker){color:#b9cbdc}
+.why-button-outline{border-color:#ffffff40;color:#f7fbff!important;background:#ffffff08}
+.why-button-outline:hover{background:#ffffff14}
+.why-sources{border-color:#ffffff18;background:#0d1b2d;color:#d6e3ef}
+.why-sources>p{color:#8ea4b8}
+.why-footer{border-top-color:#ffffff18;background:#050c14cc;color:#9fb1c5}
+.why-footer-brand strong{color:#f7fbff}
+.why-footer-brand p{color:#9fb1c5}
+.why-footer-bottom{border-top-color:#ffffff18;color:#8298ad}
+.why-footer-bottom strong{color:#dbe8f3}
+.more-frontiers{border-color:#ffffff18;background:#0d1b2d}
+.more-frontiers h3{color:#f0f6fc}
+.frontier-tags span{border-color:#ffffff18;background:#10243a;color:#b7c9dc}
+@media(prefers-reduced-motion:reduce){.daily-card,.discovery-card,.why-button{transition:none}.daily-card:hover,.discovery-card:hover,.why-button:hover{transform:none}}
