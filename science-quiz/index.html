@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Challenge yourself with interactive science quizzes from Science Buzz. Explore physics, chemistry, biology, space, technology and environmental science.">
+<meta name="theme-color" content="#06101d"><link rel="canonical" href="https://sciencebuzz.in/science-quiz/">
+<link rel="icon" href="../favicon.ico">
+<title>Science Quiz Centre | Science Buzz</title>
+<link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+<header class="topbar"><a class="logo" href="../"><span>⚛</span> Science <b>Buzz</b></a>
+<nav class="site-nav" aria-label="Main navigation"><a href="../">Home</a><a href="../why-science/">Why Science?</a><a href="../science-careers/">Science Careers</a><a href="../#subscribe">Subscribe</a><a href="../about/">About Science Buzz</a></nav></header>
+<main class="quiz-main">
+<section class="quiz-hero"><div><p class="eyebrow">SCIENCE BUZZ • THINK • TEST • DISCOVER</p><h1>Welcome to the <em>Science Quiz Centre</em></h1><p>Put your curiosity to the test. Explore science topics, challenge your knowledge and learn something new with every answer.</p><div class="hero-points"><span>✦ Learn as you play</span><span>✦ Instant explanations</span><span>✦ Track your score</span></div></div><div class="quiz-hero-art" aria-hidden="true"><div class="art-ring ring-a"></div><div class="art-ring ring-b"></div><div class="art-orb">?</div><span class="art-spark spark-a">✦</span><span class="art-spark spark-b">+</span></div></section>
+<section class="quiz-workspace" aria-labelledby="choose-title">
+<div class="workspace-heading"><div><p class="eyebrow">YOUR NEXT CHALLENGE</p><h2 id="choose-title">Choose a science quiz</h2><p>Pick a topic and difficulty to begin.</p></div><span class="quiz-count-badge"><strong id="bank-count">—</strong> questions in the library</span></div>
+<div class="setup-panel" id="setup-panel">
+<div class="setup-grid">
+<label class="setup-field"><span>SCIENCE TOPIC</span><select id="topic-select"><option value="all">All science topics</option></select></label>
+<label class="setup-field"><span>DIFFICULTY</span><select id="difficulty-select"><option value="all">All levels</option><option value="Beginner">Beginner</option><option value="Intermediate">Intermediate</option><option value="Advanced">Advanced</option></select></label>
+<label class="setup-field"><span>QUESTION COUNT</span><select id="count-select"><option value="5">5 questions</option><option value="10" selected>10 questions</option><option value="15">15 questions</option></select></label>
+</div>
+<div class="topic-chips" id="topic-chips" aria-label="Quick topic filters"></div>
+<div class="setup-actions"><p id="available-count">Loading quiz library…</p><button id="start-btn" class="primary-btn" type="button" disabled>Start quiz <span>→</span></button></div>
+</div>
+<div class="quiz-panel" id="quiz-panel" hidden>
+<div class="quiz-progress-top"><span id="question-position">QUESTION 1 OF 10</span><span id="score-live">Score: 0</span></div><div class="progress-track"><span id="progress-fill"></span></div>
+<div class="question-card"><div class="question-tags"><span id="question-topic" class="topic-label"></span><span id="question-level" class="level-label"></span></div><h3 id="question-text"></h3><div id="answer-options" class="answer-options"></div>
+<div id="feedback-panel" class="feedback-panel" hidden aria-live="polite"><strong id="feedback-title"></strong><p id="feedback-text"></p></div>
+<div class="question-actions"><button id="quit-btn" class="text-btn" type="button">Exit quiz</button><button id="next-btn" class="primary-btn" type="button" disabled>Next question →</button></div></div>
+</div>
+<div class="result-panel" id="result-panel" hidden>
+<div class="result-symbol" id="result-symbol">✦</div><p class="eyebrow">QUIZ COMPLETED</p><h2 id="result-title">Well done!</h2><p id="result-message"></p>
+<div class="result-score"><strong id="final-score">0/10</strong><span id="score-percent">0%</span></div>
+<div class="result-stats"><div><strong id="correct-total">0</strong><span>Correct</span></div><div><strong id="wrong-total">0</strong><span>To revisit</span></div><div><strong id="result-accuracy">0%</strong><span>Accuracy</span></div></div>
+<div class="result-actions"><button id="review-btn" class="secondary-btn" type="button">Review answers</button><button id="again-btn" class="primary-btn" type="button">Try another quiz ↗</button></div>
+</div>
+<div class="review-panel" id="review-panel" hidden><div class="review-heading"><h2>Answer review</h2><button id="close-review" class="text-btn" type="button">Back to results ×</button></div><div id="review-list"></div></div>
+</section>
+<section class="quiz-guidance"><div class="guidance-icon">✦</div><div><p class="eyebrow">A LITTLE SCIENCE WISDOM</p><h2>Every question is an opportunity to discover.</h2><p>Take your time, read the explanations and follow your curiosity beyond the quiz. Science is not just about getting answers right—it's about asking better questions.</p></div></section>
+</main>
+<footer><div class="footer-brand"><div class="logo"><span>⚛</span> Science <b>Buzz</b></div><p>Curiosity is where discovery begins.</p></div><div class="footer-owner"><img src="../images/digital-guide-logo.png" alt="Digital Guide" class="owner-logo"><div class="copyright"><span>© <span id="year"></span> <strong>Digital Guide</strong>. All Rights Reserved.</span><span>Science Buzz is a product of Digital Guide.</span><a href="https://www.digitalguide.co.in" target="_blank" rel="noopener noreferrer">www.digitalguide.co.in ↗</a></div></div></footer>
+<script src="quiz.js" defer></script></body></html>
