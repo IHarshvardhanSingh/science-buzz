@@ -1,0 +1,112 @@
+/* Science Careers page — page-scoped styles; global Science Buzz theme remains untouched. */
+.careers-page{--career-glow:#55e1b5;--career-blue:#6ba9ff;--career-border:#ffffff19;--career-card:#0b1a2b}
+.career-main{max-width:1280px;padding:0 clamp(18px,4vw,48px) 60px}
+.career-page a{color:inherit}
+.career-hero{min-height:540px;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(300px,.88fr);align-items:center;gap:30px;padding:48px 0 35px}
+.career-hero h1{max-width:790px;margin:0 0 20px;font-size:clamp(43px,6.2vw,76px);line-height:.99;letter-spacing:-3.5px}
+.career-hero h1 em,.career-final h2 em{font-style:normal;color:var(--career-glow)}
+.career-lead{max-width:700px;color:var(--muted);font-size:clamp(16px,1.7vw,19px);line-height:1.65}
+.career-actions{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-top:25px}
+.career-btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:999px;font-size:13px;font-weight:850;transition:.2s}
+.career-btn:hover{transform:translateY(-2px)}
+.career-btn.primary{background:var(--career-glow);color:#041019}
+.career-link{font-size:13px;font-weight:750;color:#d9e8f6}
+.hero-proof{display:flex;gap:23px;flex-wrap:wrap;margin-top:34px;padding-top:19px;border-top:1px solid var(--career-border)}
+.hero-proof span{color:var(--career-glow);font-size:10px;letter-spacing:1.3px;font-weight:900}
+.hero-proof b{display:block;color:#d4e0ed;font-size:11px;letter-spacing:0;margin-top:4px}
+.career-orbit{height:380px;position:relative;display:grid;place-items:center;isolation:isolate}
+.orbit{position:absolute;border:1px solid #6ba9ff40;border-radius:50%;transform:rotate(-25deg)}
+.orbit-a{width:310px;height:155px}.orbit-b{width:390px;height:225px;transform:rotate(35deg)}
+.orbit-core{width:155px;height:155px;border-radius:50%;display:grid;place-items:center;color:#eafff8;font-size:62px;background:radial-gradient(circle at 34% 25%,#b4ffe2,#4bd4b1 37%,#126b78 75%,#071b2b);box-shadow:0 0 95px #55e1b545}
+.orbit-dot{position:absolute;color:var(--career-blue);font-size:29px}.dot-a{top:17%;right:14%}.dot-b{bottom:17%;left:13%}
+.orbit-label{position:absolute;bottom:4%;font-size:9px;letter-spacing:2px;color:#83a6c2;font-weight:850}
+.career-section{padding:55px 0;scroll-margin-top:95px}
+.section-heading{display:flex;align-items:end;justify-content:space-between;gap:22px;margin-bottom:25px}
+.section-heading h2{font-size:clamp(28px,3.5vw,42px);line-height:1.08;letter-spacing:-1.6px;margin:0 0 10px}
+.section-heading p:not(.eyebrow){max-width:790px;margin:0;color:var(--muted);font-size:14px;line-height:1.65}
+.section-count{flex:0 0 auto;padding:8px 12px;border:1px solid var(--career-border);border-radius:99px;background:#ffffff08;color:#a8bbce;font-size:11px;font-weight:750}
+.subject-tools{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;margin-bottom:19px}
+.search-box{display:flex;align-items:center;gap:10px;min-width:min(100%,300px);padding:10px 13px;border:1px solid var(--career-border);border-radius:11px;background:#071523;color:var(--muted)}
+.search-box span{font-size:22px}.search-box input{width:100%;border:0;outline:0;background:transparent;color:#fff;font:inherit;font-size:13px}
+.filter-chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{padding:8px 12px;border:1px solid var(--career-border);border-radius:99px;background:#ffffff08;color:#b2c1d1;font:inherit;font-size:11px;font-weight:750;cursor:pointer;transition:.2s}
+.chip:hover,.chip.selected{border-color:#55e1b580;background:#55e1b51b;color:#72f0c8}
+.subject-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.subject-card,.course-card,.institution-card,.trend-card,.funding-card,.roadmap-card{min-width:0;border:1px solid var(--career-border);border-radius:17px;background:linear-gradient(145deg,#10243a,#091725);transition:transform .2s,border-color .2s}
+.subject-card{padding:19px;min-height:225px}
+.subject-card:hover,.course-card:hover,.institution-card:hover,.trend-card:hover,.funding-card:hover,.roadmap-card:hover{transform:translateY(-3px);border-color:#55e1b566}
+.subject-icon{display:grid;place-items:center;width:39px;height:39px;margin-bottom:15px;border-radius:12px;background:#55e1b51a;color:var(--career-glow);font-size:22px}
+.subject-type,.course-level,.institution-type{display:block;color:var(--career-glow);font-size:9px;font-weight:900;letter-spacing:1.3px}
+.subject-card h3,.course-card h3,.institution-card h3,.trend-card h3,.funding-card h3,.roadmap-card h3{margin:8px 0;font-size:18px;line-height:1.2}
+.subject-card p,.course-card p,.institution-card p,.trend-card p,.funding-card p{margin:0;color:var(--muted);font-size:12px;line-height:1.65}
+.subject-tags{margin-top:13px;color:#82a0ba;font-size:10px;line-height:1.5}
+.empty-state{padding:20px;border:1px dashed var(--career-border);border-radius:13px;color:var(--muted);text-align:center}
+.trending-section{padding-top:62px}
+.trend-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.trend-card{padding:22px;min-height:190px}
+.trend-feature{grid-column:span 2;background:radial-gradient(circle at 90% 0,#174d60 0,#10283d 45%,#0a1827 100%)}
+.trend-badge{display:inline-block;color:var(--career-glow);font-size:9px;font-weight:900;letter-spacing:1.2px}
+.trend-card h3{font-size:20px;margin:12px 0 8px}
+.trend-skills{display:inline-block;margin-top:16px;color:#a5c4da;font-size:10px}
+.trend-note,.directory-tip,.warning-note{margin-top:18px;padding:17px 19px;border-left:3px solid var(--career-glow);border-radius:0 12px 12px 0;background:#55e1b50d;color:#a9bdcf;font-size:12px;line-height:1.7}
+.trend-note b,.directory-tip b,.warning-note b{color:#e9f7f4}
+.course-toolbar{margin-bottom:17px}
+.course-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.course-card{padding:21px}
+.course-card h3{font-size:19px}
+.course-card dl{margin:16px 0 0;padding-top:13px;border-top:1px solid var(--career-border)}
+.course-card dt{margin-top:9px;color:#d9e9f4;font-size:10px;font-weight:850}
+.course-card dd{margin:3px 0 0;color:var(--muted);font-size:11px;line-height:1.55}
+.course-disclaimer{margin:18px 0 0;color:#8298ad;font-size:11px;line-height:1.6}
+.college-section{padding-top:65px}
+.institution-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.institution-card{padding:20px;display:flex;flex-direction:column;align-items:flex-start;min-height:205px}
+.institution-card h3{font-size:18px}
+.institution-card p{flex:1;margin-bottom:14px}
+.institution-card a,.country-card a,.funding-card a{display:inline-block;margin:5px 12px 0 0;color:var(--career-glow);font-size:11px;font-weight:800}
+.institution-card a:hover,.country-card a:hover,.funding-card a:hover{text-decoration:underline}
+.exam-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.exam-card{display:flex;flex-direction:column;gap:7px;padding:18px;border:1px solid var(--career-border);border-radius:14px;background:#0c1b2c;transition:.2s}
+.exam-card:hover{border-color:#55e1b577;transform:translateY(-2px)}
+.exam-card b{color:#f3f8fc;font-size:16px}.exam-card span{color:var(--muted);font-size:11px;line-height:1.5}.exam-card small{margin-top:4px;color:var(--career-glow);font-size:10px;font-weight:800}
+.global-section{padding-top:65px}
+.country-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.country-card{display:flex;flex-direction:column;align-items:flex-start;padding:21px;border:1px solid var(--career-border);border-radius:17px;background:linear-gradient(145deg,#10243a,#091725)}
+.country-code{display:grid;place-items:center;width:37px;height:30px;border-radius:8px;background:#55e1b51b;color:var(--career-glow);font-size:11px;font-weight:900}
+.country-card h3{margin:12px 0 7px;font-size:20px}.country-card p{min-height:58px;margin:0 0 14px;color:var(--muted);font-size:12px;line-height:1.6}
+.country-card>b{margin-top:8px;color:#dceaf4;font-size:10px}.country-card>span:not(.country-code){color:var(--muted);font-size:11px;line-height:1.55}
+.abroad-process{display:grid;grid-template-columns:.75fr 1.25fr;gap:30px;margin-top:28px;padding:clamp(22px,3vw,34px);border:1px solid var(--career-border);border-radius:20px;background:linear-gradient(135deg,#102b3b,#0b1929)}
+.abroad-process h3{margin:0 0 10px;font-size:25px;line-height:1.15}.abroad-process p:not(.eyebrow){color:var(--muted);font-size:12px;line-height:1.6}
+.abroad-process ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 20px;margin:0;padding:0;list-style:none;counter-reset:steps}
+.abroad-process li{position:relative;padding-left:35px;counter-increment:steps}
+.abroad-process li:before{content:counter(steps,decimal-leading-zero);position:absolute;left:0;top:0;color:var(--career-glow);font-size:11px;font-weight:900}
+.abroad-process li b{display:block;color:#e8f2f9;font-size:12px}.abroad-process li span{display:block;margin-top:4px;color:var(--muted);font-size:10px;line-height:1.55}
+.warning-note{border-left-color:#e6b75e;background:#e6b75e0d}
+.funding-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+.funding-card{padding:19px}
+.funding-card h3{font-size:16px}
+.roadmap-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+.roadmap-card{padding:20px}
+.roadmap-card>span{display:grid;place-items:center;width:31px;height:31px;border-radius:9px;background:#55e1b51b;color:var(--career-glow);font-size:11px;font-weight:900}
+.roadmap-card h3{font-size:17px;margin:13px 0}
+.roadmap-card ul{margin:0;padding-left:16px;color:var(--muted);font-size:11px;line-height:1.7}
+.decision-panel{display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center;margin-top:18px;padding:25px;border:1px solid #55e1b533;border-radius:17px;background:#55e1b50b}
+.decision-panel h3{margin:0 0 8px;font-size:23px}.decision-panel p:not(.eyebrow){margin:0;color:var(--muted);font-size:12px;line-height:1.65}
+.decision-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.decision-steps span{padding:11px 7px;border:1px solid var(--career-border);border-radius:10px;color:#cbd9e6;text-align:center;font-size:10px}
+.decision-steps b{display:block;margin-bottom:5px;color:var(--career-glow);font-size:12px}
+.safety-guidance{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center;margin-top:35px;padding:clamp(24px,4vw,42px);border:1px solid var(--career-border);border-radius:22px;background:linear-gradient(120deg,#10283a,#0b1726)}
+.guidance-copy h2{margin:0 0 12px;font-size:clamp(25px,3vw,35px);line-height:1.1;letter-spacing:-1px}
+.guidance-copy p:not(.eyebrow){margin:0;color:var(--muted);font-size:13px;line-height:1.7}
+.guidance-points{display:grid;gap:10px}
+.guidance-points span{padding:10px 12px;border:1px solid var(--career-border);border-radius:10px;background:#ffffff06;color:#c8d8e6;font-size:11px}
+.guidance-points span:first-letter{color:var(--career-glow)}
+.career-final{margin:65px 0 15px;padding:clamp(30px,5vw,55px);border:1px solid #55e1b544;border-radius:23px;background:radial-gradient(circle at 85% 0,#15465a,#10283b 45%,#0a1929);text-align:center}
+.career-final h2{max-width:800px;margin:0 auto 12px;font-size:clamp(30px,4.5vw,48px);line-height:1.05;letter-spacing:-1.7px}
+.career-final>p:not(.eyebrow){max-width:650px;margin:0 auto 20px;color:var(--muted);font-size:14px}
+.career-final>div{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.career-btn.secondary{border:1px solid var(--career-border);background:#ffffff08;color:#edf6fc}
+.careers-page footer{margin-top:40px}
+@media(max-width:1000px){.subject-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.roadmap-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.funding-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.institution-grid,.country-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:780px){.career-main{padding:0 18px 40px}.career-hero{grid-template-columns:1fr;min-height:auto;padding:55px 0 15px}.career-hero h1{font-size:clamp(42px,10vw,62px);letter-spacing:-2.5px}.career-orbit{height:270px}.orbit-a{width:230px;height:120px}.orbit-b{width:300px;height:175px}.orbit-core{width:125px;height:125px}.section-heading{align-items:flex-start;flex-direction:column;gap:12px}.career-section{padding:40px 0}.subject-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.trend-grid,.course-grid,.exam-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.trend-feature{grid-column:span 2}.abroad-process{grid-template-columns:1fr}.abroad-process ol{grid-template-columns:repeat(2,minmax(0,1fr))}.decision-panel,.safety-guidance{grid-template-columns:1fr}.decision-steps{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:520px){.subject-grid,.trend-grid,.course-grid,.institution-grid,.exam-grid,.country-grid,.roadmap-grid,.funding-grid{grid-template-columns:1fr}.trend-feature{grid-column:auto}.subject-card{min-height:0}.country-card p{min-height:0}.abroad-process ol{grid-template-columns:1fr}.decision-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-proof{gap:13px}.career-final{margin-top:40px}.career-actions{gap:13px}}
