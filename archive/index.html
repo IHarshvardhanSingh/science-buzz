@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore the Science Buzz archive: discover science facts, discoveries and ideas across physics, biology, space, technology and more.">
+<meta name="theme-color" content="#06101d">
+<link rel="canonical" href="https://sciencebuzz.in/archive/">
+<link rel="icon" href="../favicon.ico">
+<title>Science Fact Archive | Science Buzz</title>
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="archive.css">
+</head>
+<body>
+<header class="topbar">
+<a class="logo" href="../"><span>⚛</span> Science <b>Buzz</b></a>
+<nav class="site-nav" aria-label="Main navigation">
+<a href="../">Home</a><a href="../why-science/">Why Science?</a><a href="../science-careers/">Science Careers</a><a href="../#subscribe">Subscribe</a><a href="../about/">About Science Buzz</a>
+</nav>
+</header>
+<main class="archive-main">
+<section class="archive-hero">
+<div class="hero-copy">
+<p class="eyebrow">SCIENCE BUZZ • DISCOVER • EXPLORE • LEARN</p>
+<h1>The Science <em>Fact Archive</em></h1>
+<p class="hero-lead">Curiosity has no expiry date. Explore the discoveries, ideas and remarkable facts published by Science Buzz—all in one place.</p>
+<div class="hero-stats" aria-live="polite">
+<div><strong id="total-count">—</strong><span>Published facts</span></div>
+<div><strong id="topic-count">—</strong><span>Science topics</span></div>
+</div>
+</div>
+<div class="archive-orbit" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit-core">⚛</div><span class="orbit-star star-a">✦</span><span class="orbit-star star-b">+</span></div>
+</section>
+<section class="archive-content" aria-labelledby="archive-heading">
+<div class="section-heading">
+<div><p class="eyebrow">THE COLLECTION</p><h2 id="archive-heading">Explore every discovery</h2><p class="section-intro">Search by keyword or narrow the collection by topic.</p></div>
+<span class="archive-live-tag"><i></i> Living archive</span>
+</div>
+<div class="archive-tools">
+<label class="search-box" for="archive-search"><span aria-hidden="true">⌕</span><input id="archive-search" type="search" placeholder="Search facts, discoveries or keywords…" autocomplete="off"><kbd>SEARCH</kbd></label>
+<label class="filter-control" for="category-filter"><span>TOPIC</span><select id="category-filter"><option value="all">All topics</option></select></label>
+<label class="filter-control sort-control" for="sort-order"><span>SORT BY</span><select id="sort-order"><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="title">Title A–Z</option></select></label>
+</div>
+<div class="results-line"><p id="results-count" aria-live="polite">Loading the science archive…</p><button id="clear-filters" type="button" class="clear-button" hidden>Clear filters ×</button></div>
+<div id="archive-grid" class="archive-grid" aria-live="polite">
+<div class="loading-state"><span class="loader"></span><p>Gathering discoveries from the Science Buzz archive…</p></div>
+</div>
+<div id="archive-error" class="archive-message" role="alert" hidden>We couldn't load the science archive right now. Please refresh the page and try again.</div>
+</section>
+<section class="archive-note">
+<div class="note-icon">✦</div><div><p class="eyebrow">STAY CURIOUS</p><h2>Every fact is a starting point.</h2><p>Follow the source, ask questions and keep exploring. New discoveries are added as Science Buzz publishes them.</p></div><a href="../#today" class="note-link">Discover the latest fact ↗</a>
+</section>
+</main>
+<footer>
+<div class="footer-brand"><div class="logo"><span>⚛</span> Science <b>Buzz</b></div><p>Curiosity is where discovery begins.</p></div>
+<div class="footer-owner"><img src="../images/digital-guide-logo.png" alt="Digital Guide" class="owner-logo"><div class="copyright"><span>© <span id="year"></span> <strong>Digital Guide</strong>. All Rights Reserved.</span><span>Science Buzz is a product of Digital Guide.</span><a href="https://www.digitalguide.co.in" target="_blank" rel="noopener noreferrer">www.digitalguide.co.in ↗</a></div></div>
+</footer>
+<script src="archive.js" defer></script>
+</body>
+</html>
