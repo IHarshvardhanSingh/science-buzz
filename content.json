@@ -5,6 +5,18 @@
   },
   "facts": [
     {
+      "id": "2026-12-20",
+      "date": "2026-12-20",
+      "category": "Physics",
+      "title": "CERN Opens a Window into the Zeptoverse",
+      "headline": "A rare particle decay is helping scientists investigate distances around 100 billion times smaller than an atom.",
+      "description": "Scientists working with the LHCb experiment at CERN have found evidence of an extremely rare decay in which a B⁰ meson transforms into two muons. This process occurs only about once in every ten billion decays. Announced on 3 November 2026, the result allows physicists to investigate particle interactions at distances around \\(10^{-21}\\) metres, known as the zeptometre scale. The measurement is currently evidence rather than a confirmed discovery, but it could help scientists search for signs of new particles and physics beyond the Standard Model.",
+      "source": "CERN",
+      "image": "images/2026-12-20-cern-s-window-into-the-zeptoverse.png",
+      "seoTitle": "CERN's Zeptoverse Exploring the Smallest Scales of Physics",
+      "seoDescription": "Discover how CERN's LHCb experiment uses a rare particle decay to investigate the zeptometre scale and explore fundamental physics."
+    },
+    {
       "id": "2026-12-12",
       "date": "2026-12-12",
       "category": "Technology",
